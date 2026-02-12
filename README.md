@@ -1,4 +1,4 @@
-# Lift Waiting Counter (Camera Rules)
+# Elevator Camera CLI
 
 This CLI app calculates how many people are **really waiting for the lift** using camera counts and configurable dependency rules.
 
